@@ -1,0 +1,12 @@
+## [Overview](https://github.com/charonn0/RB-BZip2/wiki)
+* [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2)
+  * Classes
+    * [Compressor](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Compressor)
+    * [Decompressor](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Decompressor)
+    * [**BZ2Stream**](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream)
+  * Methods
+    * [**Compress**](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Compress)
+    * [**Decompress**](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Decompress)
+    * [IsAvailable](https://github.com/charonn0/RB-BZip2/wiki/BZip2.IsAvailable)
+    * [IsBZipped](https://github.com/charonn0/RB-BZip2/wiki/BZip2.IsBZipped)
+    * [Version](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Version)

@@ -1,0 +1,12 @@
+# [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[BZ2Stream](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream).ReadError
+
+## Method Signature
+```vbnet 
+ Function ReadError() As Boolean
+```
+
+## Return value
+Returns `True` if BZip2 reports an error.
+
+## See also
+* [BZ2Stream](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream).[WriteError](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.WriteError)
