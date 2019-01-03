@@ -23,5 +23,5 @@ This example creates a BZ2Stream from a zero-length MemoryBlock and writes(compr
   z.Write("Hello, world!")
   z.Close
   z = New BZip2.BZ2Stream(data)
-  MsgBox(z.ReadAll)
+  MsgBox(z.Read(64))
 ```
