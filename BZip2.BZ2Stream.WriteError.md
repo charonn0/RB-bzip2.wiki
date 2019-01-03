@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet 
- Function WriteError() As Boolean
+ Function WriteError() As Boolean Implements Writeable.WriteError
 ```
 
 ## Return value
