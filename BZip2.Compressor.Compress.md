@@ -16,7 +16,7 @@
 ## Remarks
 This method processes uncompressed bytes from `ReadFrom` into the compressor, and writes any compressed bytes that were emitted to `WriteTo`. If `ReadCount` is specified then exactly `ReadCount` uncompressed bytes are read; otherwise uncompressed bytes will continue to be read until `ReadFrom.EOF=True`.
 
-In both versions the unprocessed portion of the input is retained by the compressor until a subsequent call to this method.
+The unprocessed portion of the input is retained by the compressor until a subsequent call to this method.
 
 `BZip2` does not necessarily consume uncompressed data immediately. The "sliding window" determines the size of the compression buffer, and the size of the compression buffer determines how many uncompressed bytes have to be consumed in order to emit one or more compressed bytes.
 
