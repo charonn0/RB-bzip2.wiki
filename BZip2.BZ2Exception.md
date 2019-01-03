@@ -8,9 +8,7 @@
 ## Remarks
 This exception type will be raised if a required BZip2 function call returns an error code. The `ErrorNumber` and `Message` properties will contain the error code and a message for that code, respectively. 
 
-## Error numbers
-
-### BZip2 errors
+## BZip2 Error numbers
 |Name|Number|Comment|
 |----|------|-------|
 |BZ_OK|`0`|No error.|
