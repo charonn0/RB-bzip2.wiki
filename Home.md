@@ -86,8 +86,6 @@ This example opens an existing bzip file and decompresses it into a `MemoryBlock
 3. Copy the `BZip2` module into your project and save.
 
 ### Ensure the BZip2 shared library is installed
-BZip2 is installed by default on most Unix-like operating systems, including OS X and most Linux distributions.
-
-Windows does not have it installed by default, you will need to ship the DLL with your application.
+BZip2 is installed by default on most Unix-like operating systems. Windows does not have it installed by default, you will need to ship the DLL with your application. Binaries can be built from source, [available here](ftp://sources.redhat.com/pub/bzip2/v102/bzip2-1.0.2.tar.gz).
 
 RB-BZip2 will raise a PlatformNotSupportedException when used if all required DLLs/SOs/DyLibs are not available at runtime. 
