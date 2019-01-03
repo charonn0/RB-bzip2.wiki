@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet 
- Sub Write(Text As String)
+ Sub Write(Text As String) Implements Writeable.Write
 ```
 
 ## Parameters
