@@ -21,5 +21,5 @@ Contains all methods, properties, classes, etc. relating to BZip2.
 * [Compress](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Compress)
 * [Decompress](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Decompress)
 * [IsAvailable](https://github.com/charonn0/RB-BZip2/wiki/BZip2.IsAvailable)
-* [IsBZipped(https://github.com/charonn0/RB-BZip2/wiki/BZip2.IsBZipped)
+* [IsBZipped](https://github.com/charonn0/RB-BZip2/wiki/BZip2.IsBZipped)
 * [Version](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Version)
