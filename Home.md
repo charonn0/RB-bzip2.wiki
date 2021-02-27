@@ -1,5 +1,5 @@
 ## Introduction
-[BZip2](https://en.wikipedia.org/wiki/BZip2) is commonly used general purpose data compression algorithm. 
+[BZip2](https://en.wikipedia.org/wiki/BZip2) is a commonly used general purpose data compression algorithm. 
 
 **RB-BZip2** is a BZip2 [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo projects.
 
