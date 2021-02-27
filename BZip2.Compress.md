@@ -25,7 +25,7 @@
 Returns `True` if there were no errors writing to a `Writeable` or `FolderItem`; or, a `MemoryBlock` containing the compressed data.
 
 ## Remarks
-Compresses data from the `Source` argument into the `Destination` argument; methods without a `Destination` argument return the compressed data instead.
+Compresses data from the `Source` argument into the `Destination` argument; methods without a `Destination` parameter return the compressed data instead.
 
 ## Examples
 Compress a string into a string:
