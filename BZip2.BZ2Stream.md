@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).BZ2Stream
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class BZ2Stream
  Implements Readable,Writeable
 ```
@@ -42,7 +42,7 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 ## Example
 This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Constructor), and writes some data that will be compressed using GZip at maximum compression:
 
-```vbnet
+```realbasic
   Dim output As New MemoryBlock(0)
   Dim compressor As New BZip2.BZ2Stream(output)
   compressor.Write("Hello, world!")

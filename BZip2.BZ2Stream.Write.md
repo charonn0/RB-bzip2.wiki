@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[BZ2Stream](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream).Write
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Sub Write(Text As String) Implements Writeable.Write
 ```
 

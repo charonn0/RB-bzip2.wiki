@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[BZ2Stream](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream).Create
 
 ## Method Signatures
-```vbnet 
+```realbasic 
  Shared Function Create(OutputStream As Writeable,  CompressionLevel As Integer = BZip2.Z_DEFAULT_COMPRESSION) As BZip2.BZ2Stream
  Shared Function Create(OutputStream As FolderItem, CompressionLevel As Integer = BZip2.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False) As BZip2.BZ2Stream
 ```

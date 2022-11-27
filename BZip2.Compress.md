@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).Compress
 
 ## Method Signatures
-```vbnet
+```realbasic
  Protected Function Compress(Source As FolderItem, Destination As FolderItem, CompressionLevel As Integer = BZip2.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False) As Boolean
  Protected Function Compress(Source As FolderItem, Destination As Writeable, CompressionLevel As Integer = BZip2.Z_DEFAULT_COMPRESSION) As Boolean
  Protected Function Compress(Source As MemoryBlock, Destination As FolderItem, CompressionLevel As Integer = BZip2.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False) As Boolean
@@ -29,13 +29,13 @@ Compresses data from the `Source` argument into the `Destination` argument; meth
 
 ## Examples
 Compress a string into a string:
-```vbnet
+```realbasic
   Dim data As String = "hello, world!"
   Dim comp As String = BZip2.Compress(data)
 ```
 
 Compress a string into a file:
-```vbnet
+```realbasic
   Dim data As String = "hello, world!"
   Dim comp As FolderItem = SpecialFolder.Desktop.Child("example.bin")
   If Not BZip2.Compress(data, comp) Then
@@ -44,7 +44,7 @@ Compress a string into a file:
 ```
 
 Compress a file into a string:
-```vbnet
+```realbasic
   Dim data As FolderItem = SpecialFolder.Desktop.Child("example.bin")
   Dim comp As String = BZip2.Compress(data)
 ```

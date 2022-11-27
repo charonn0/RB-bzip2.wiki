@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).Compressor
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class Compressor
 ```
 

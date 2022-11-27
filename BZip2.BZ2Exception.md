@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).BZip2Exception
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class BZip2Exception
  Inherits RuntimeException
 ```

@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[BZ2Stream](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream).CreatePipe
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Shared Function CreatePipe(InputStream As Readable, OutputStream As Writeable, CompressionLevel As Integer = BZip2.Z_DEFAULT_COMPRESSION) As BZip2.BZ2Stream
 ```
 

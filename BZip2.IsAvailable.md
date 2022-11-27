@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).IsAvailable
 
 ## Method Signature
-```vbnet
+```realbasic
  Protected Function IsAvailable() As Boolean
 ```
 

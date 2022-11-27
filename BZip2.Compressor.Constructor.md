@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[Compressor](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Compressor).Constructor
 
 ## Method Signature
-```vbnet 
+```realbasic 
 Sub Constructor(BlockSize100K As Integer = BZip2.BZ_DEFAULT_COMPRESSION, Verbosity As Integer = 0, WorkFactor As Integer = 0)
 ```
 

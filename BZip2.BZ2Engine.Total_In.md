@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[bz2Engine](https://github.com/charonn0/RB-BZip2/wiki/BZip2.bz2Engine).Total_In
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Function Total_In() As UInt64
 ```
 

@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[BZ2Stream](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream).Constructor
 
 ## Method Signatures
-```vbnet 
+```realbasic 
  Sub Constructor(Source As MemoryBlock,  CompressionLevel As Integer = BZip2.Z_DEFAULT_COMPRESSION)
  Sub Constructor(Source As BinaryStream, CompressionLevel As Integer = BZip2.Z_DEFAULT_COMPRESSION)
 ```
@@ -17,7 +17,7 @@ Constructs a BZ2Stream from the `Source` MemoryBlock or BinaryStream. If the `So
 ## Example
 This example creates a BZ2Stream from a zero-length MemoryBlock and writes(compresses) as string into it, then it creates a second BZ2Stream for reading the compressed string:
 
-```vbnet
+```realbasic
   Dim data As New MemoryBlock(0)
   Dim z As New BZip2.BZ2Stream(data)
   z.Write("Hello, world!")

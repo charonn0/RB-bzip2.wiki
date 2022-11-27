@@ -1,7 +1,7 @@
 # BZip2
 
 ## Module declaration
-```vbnet
+```realbasic
  Module BZip2
 ```
 

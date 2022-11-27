@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[BZ2Stream](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream).Open
 
 ## Method Signatures
-```vbnet 
+```realbasic 
  Shared Function Open(InputStream As Readable) As BZip2.BZ2Stream
  Shared Function Open(InputStream As FolderItem) As BZip2.BZ2Stream
 ```

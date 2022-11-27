@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).IsBZipped
 
 ## Method Signatures
-```vbnet
+```realbasic
  Function IsBZipped(Extends TargetFile As FolderItem) As Boolean
  Function IsBZipped(Extends Target As MemoryBlock) As Boolean
 ```

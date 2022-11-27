@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[BZ2Stream](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream).IsWriteable
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Function IsWriteable() As Boolean
 ```
 

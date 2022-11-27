@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).Decompress
 
 ## Method Signatures
-```vbnet
+```realbasic
  Protected Function Decompress(Source As FolderItem, Destination As FolderItem, Overwrite As Boolean = False) As Boolean
  Protected Function Decompress(Source As FolderItem, Destination As Writeable) As Boolean
  Protected Function Decompress(Source As MemoryBlock, Destination As FolderItem, Overwrite As Boolean = False) As Boolean
@@ -29,13 +29,13 @@ Decompresses data from the `Source` argument into the `Destination` argument; me
 
 ## Examples
 Decompress a string into a string:
-```vbnet
+```realbasic
   Dim data As String = BZip2.Compress("hello, world!") ' some compressed data
   Dim Decompressd As String = BZip2.Decompress(data)
 ```
 
 Decompress a string into a file:
-```vbnet
+```realbasic
   Dim data As String = BZip2.Compress("hello, world!") ' some compressed data
   Dim Decompressd As FolderItem = SpecialFolder.Desktop.Child("example.bin")
   If Not BZip2.Decompress(data, Decompressd) Then
@@ -44,7 +44,7 @@ Decompress a string into a file:
 ```
 
 Decompress a file into a string:
-```vbnet
+```realbasic
   Dim data As FolderItem = SpecialFolder.Desktop.Child("example.bin") ' a compressed file
   Dim Decompressd As String = BZip2.Decompress(data)
 ```

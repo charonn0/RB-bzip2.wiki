@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).[Decompressor](https://github.com/charonn0/RB-BZip2/wiki/BZip2.Decompressor).Decompress
 
 ## Method Signature
-```vbnet 
+```realbasic 
   Function Decompress(ReadFrom As Readable, WriteTo As Writeable, ReadCount As Integer = -1) As Boolean
 ```
 

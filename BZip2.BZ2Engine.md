@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).bz2Engine
 
 ## Class Declaration
-```vbnet
+```realbasic
  Private Class bz2Engine
 ```
 

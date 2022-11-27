@@ -1,7 +1,7 @@
 # [BZip2](https://github.com/charonn0/RB-BZip2/wiki/BZip2).Decompressor
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class Decompressor
 ```
 
@@ -21,7 +21,7 @@ This class performs decompression of a `BZip2` stream. If you don't need low-lev
 ## Example
 This example decompresses a string:
 
-```vbnet
+```realbasic
   Dim bzstring As String ' assume a bzipped string 
   Dim inf As New BZip2.Decompressor()
   Dim uncompressed As String = inf.Decompress(bzstring)
