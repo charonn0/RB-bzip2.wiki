@@ -43,7 +43,7 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 * [Open](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Open)
 
 ## Example
-This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Constructor), and writes some data that will be compressed using GZip at maximum compression:
+This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Constructor), and writes some data to be compressed:
 
 ```realbasic
   Dim output As New MemoryBlock(0)
