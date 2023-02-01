@@ -39,7 +39,6 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 
 ## Shared Methods
 * [Create](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Create)
-* [CreatePipe](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.CreatePipe)
 * [Open](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Open)
 
 ## Example
