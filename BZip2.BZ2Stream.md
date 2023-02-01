@@ -23,9 +23,12 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 * [IsReadable](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.IsReadable)
 * [IsWriteable](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.IsWriteable)
 * [LastError](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.LastError)
+* [Lookahead](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Lookahead)
 * [Read](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Read)
+* [ReadLine](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.ReadLine)
 * [ReadError](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.ReadError)
 * [Write](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.Write)
+* [WriteLine](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.WriteLine)
 * [WriteError](https://github.com/charonn0/RB-BZip2/wiki/BZip2.BZ2Stream.WriteError)
 
 ## Properties
